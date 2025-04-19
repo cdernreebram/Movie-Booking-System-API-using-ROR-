@@ -1,0 +1,11 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: 5
+  username: burapha 
+  password:   
+  host: localhost
+
+development:
+  <<: *default
+  database: Example_Movie_Booking_System_By_P_Nut

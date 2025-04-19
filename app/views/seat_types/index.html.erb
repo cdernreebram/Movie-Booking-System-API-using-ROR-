@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Seat types" %>
+
+<h1>Seat types</h1>
+
+<div id="seat_types">
+  <% @seat_types.each do |seat_type| %>
+    <%= render seat_type %>
+    <p>
+      <%= link_to "Show this seat type", seat_type %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New seat type", new_seat_type_path %>

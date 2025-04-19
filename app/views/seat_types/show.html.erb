@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @seat_type %>
+
+<div>
+  <%= link_to "Edit this seat type", edit_seat_type_path(@seat_type) %> |
+  <%= link_to "Back to seat types", seat_types_path %>
+
+  <%= button_to "Destroy this seat type", @seat_type, method: :delete %>
+</div>

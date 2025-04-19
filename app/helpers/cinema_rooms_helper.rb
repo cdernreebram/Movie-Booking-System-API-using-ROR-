@@ -1,0 +1,2 @@
+module CinemaRoomsHelper
+end

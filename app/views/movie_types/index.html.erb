@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Movie types" %>
+
+<h1>Movie types</h1>
+
+<div id="movie_types">
+  <% @movie_types.each do |movie_type| %>
+    <%= render movie_type %>
+    <p>
+      <%= link_to "Show this movie type", movie_type %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New movie type", new_movie_type_path %>

@@ -1,0 +1,12 @@
+<% content_for :title, "Editing cinema room" %>
+
+<h1>Editing cinema room</h1>
+
+<%= render "form", cinema_room: @cinema_room %>
+
+<br>
+
+<div>
+  <%= link_to "Show this cinema room", @cinema_room %> |
+  <%= link_to "Back to cinema rooms", cinema_rooms_path %>
+</div>

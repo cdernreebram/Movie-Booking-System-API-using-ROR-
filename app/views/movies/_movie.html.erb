@@ -1,0 +1,21 @@
+<div id="<%= dom_id movie %>">
+  <p>
+    <strong>Name:</strong>
+    <%= movie.name %>
+  </p>
+
+  <p>
+    <strong>Description:</strong>
+    <%= movie.description %>
+  </p>
+
+  <p>
+    <strong>Movie Type:</strong>
+    <%= movie.movie_type.name if movie.movie_type %>
+  </p>
+
+  <p>
+    <strong>Cinema:</strong>
+    <%= movie.cinema.name if movie.cinema %>
+  </p>
+</div>

@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @cinema_room %>
+
+<div>
+  <%= link_to "Edit this cinema room", edit_cinema_room_path(@cinema_room) %> |
+  <%= link_to "Back to cinema rooms", cinema_rooms_path %>
+
+  <%= button_to "Destroy this cinema room", @cinema_room, method: :delete %>
+</div>

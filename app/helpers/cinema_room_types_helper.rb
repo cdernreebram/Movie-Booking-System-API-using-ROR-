@@ -1,0 +1,2 @@
+module CinemaRoomTypesHelper
+end

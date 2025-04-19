@@ -1,0 +1,11 @@
+<% content_for :title, "New movie type" %>
+
+<h1>New movie type</h1>
+
+<%= render "form", movie_type: @movie_type %>
+
+<br>
+
+<div>
+  <%= link_to "Back to movie types", movie_types_path %>
+</div>

@@ -1,0 +1,12 @@
+<% content_for :title, "Editing seat type" %>
+
+<h1>Editing seat type</h1>
+
+<%= render "form", seat_type: @seat_type %>
+
+<br>
+
+<div>
+  <%= link_to "Show this seat type", @seat_type %> |
+  <%= link_to "Back to seat types", seat_types_path %>
+</div>
